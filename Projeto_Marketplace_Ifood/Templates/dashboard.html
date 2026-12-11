@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block body %}
+    <div class="container">
+        <h1>Bem vindo, {{ user.username }}!</h1>
+        <p>Bem-vindo ao seu painel de controle!</p>
+        <a href="{{ url_for('logout') }}" class="btn btn-logout">Sair</a>
+{% endblock %}
